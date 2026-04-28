@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Okuma Dedektifi",
+    "slug": "okuma-dedektifi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "okuma-dedektifi",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF9F0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.villaakedemia.okumadedektifi",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Okuma Dedektifi, telaffuz alıştırmaları için mikrofonunuza erişmek istiyor."
+      }
+    },
+    "android": {
+      "package": "com.villaakedemia.okumadedektifi",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#F5A623"
+      },
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#F5A623"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Okuma Dedektifi, telaffuz alıştırmaları için mikrofonunuza erişmek istiyor."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "FILL_AFTER_EAS_INIT"
+      }
+    }
+  }
+}
